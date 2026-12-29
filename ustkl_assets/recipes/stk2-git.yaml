@@ -4,7 +4,7 @@ recipe:
 
 assets:
   type: git
-  url: https://github.com/Pttn/stk-assets.git
+  url: https://github.com/Fouks0/stk-assets.git
   updatable: yes
 
 code:
