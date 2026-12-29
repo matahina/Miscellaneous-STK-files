@@ -1,0 +1,18 @@
+recipe:
+  name: STK2 (server only) (git)
+  stk-version: 2
+
+assets:
+  type: git
+  url: https://github.com/Pttn/stk-assets.git
+  updatable: yes
+
+code:
+  type: git
+  url: standard
+  release: none
+  commit: none
+  branch: BalanceSTK2
+  patch: none
+  updatable: yes
+  cmake_options: -DSERVER_ONLY=ON -DUSE_SQLITE3=ON -DCMAKE_BUILD_TYPE=RelWithDebInfo

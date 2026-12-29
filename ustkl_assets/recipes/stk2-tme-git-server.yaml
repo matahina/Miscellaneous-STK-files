@@ -15,4 +15,4 @@ code:
   branch: tyre2X
   patch: none
   updatable: yes
-  cmake_options: -DSERVER_ONLY=ON -DUSE_SQLITE3=ON -DWEB_SUPPORT=ON -DUSE_RECORDS_V2=ON -DCMAKE_BUILD_TYPE=RelWithDebInfo
+  cmake_options: -DSERVER_ONLY=ON -DUSE_SQLITE3=ON -DCMAKE_BUILD_TYPE=RelWithDebInfo
